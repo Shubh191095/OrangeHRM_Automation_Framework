@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--
+==============================================================================
+FILE NAME : log4j2.xml
+==============================================================================
+
+PURPOSE
+
+Configure Log4j Logging Framework.
+
+WHAT IS LOG4J?
+
+Log4j is used to generate execution logs.
+
+Instead of System.out.println(),
+
+we use
+
+logger.info()
+
+logger.warn()
+
+logger.error()
+
+logger.debug()
+
+==============================================================================
+
+LOG LEVELS
+
+INFO  -> General Information
+
+WARN  -> Warning Message
+
+ERROR -> Error Message
+
+DEBUG -> Debugging Information
+
+==============================================================================
+
+-->
+
+<Configuration status="WARN">
+
+    <Appenders>
+
+        <!-- Console Output -->
+
+        <Console name="Console" target="SYSTEM_OUT">
+
+            <PatternLayout
+                pattern="%d{dd-MM-yyyy HH:mm:ss} %-5level %c{1} - %msg%n"/>
+
+        </Console>
+
+        <!-- Log File -->
+
+        <File
+            name="FileLogger"
+            fileName="logs/Automation.log">
+
+            <PatternLayout
+                pattern="%d{dd-MM-yyyy HH:mm:ss} %-5level %c{1} - %msg%n"/>
+
+        </File>
+
+    </Appenders>
+
+    <Loggers>
+
+        <Root level="info">
+
+            <AppenderRef ref="Console"/>
+
+            <AppenderRef ref="FileLogger"/>
+
+        </Root>
+
+    </Loggers>
+
+</Configuration>

@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<!--
+==============================================================================
+FILE NAME : parallel-testng.xml
+==============================================================================
+
+PURPOSE
+
+Execute test cases in parallel using TestNG.
+
+==============================================================================
+
+WHAT IS PARALLEL EXECUTION?
+
+Parallel Execution allows multiple test cases
+to run simultaneously.
+
+Instead of executing
+
+Test 1
+
+↓
+
+Test 2
+
+↓
+
+Test 3
+
+They execute together.
+
+==============================================================================
+
+WHY DO WE USE PARALLEL EXECUTION?
+
+✓ Reduce Execution Time
+
+✓ Faster Regression Testing
+
+✓ Execute Multiple Browsers
+
+✓ Improve Framework Performance
+
+==============================================================================
+
+PARALLEL TYPES
+
+parallel="tests"
+
+Runs multiple <test> tags simultaneously.
+
+
+
+parallel="classes"
+
+Runs multiple classes simultaneously.
+
+
+parallel="methods"
+
+Runs multiple @Test methods simultaneously.
+
+==============================================================================
+
+INTERVIEW QUESTIONS
+
+Q1. What is Parallel Execution?
+
+Ans:
+
+Parallel Execution runs multiple test cases
+at the same time to reduce execution time.
+
+
+
+Q2. Which attribute controls parallel execution?
+
+Ans:
+
+parallel
+
+
+
+Q3. Which attribute controls the number of threads?
+
+Ans:
+
+thread-count
+
+==============================================================================
+
+-->
+
+<suite name="OrangeHRM Parallel Suite"
+       parallel="classes"
+       thread-count="2">
+
+    <test name="Parallel Test">
+
+        <classes>
+
+            <class name="com.orangehrm.tests.LoginTest"/>
+
+            <class name="com.orangehrm.tests.AddEmployeeTest"/>
+
+        </classes>
+
+    </test>
+
+</suite>

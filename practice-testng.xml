@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--
+==============================================================================
+FILE NAME : practice-testng.xml
+==============================================================================
+
+PURPOSE
+
+This XML file is used to execute TestNG test classes.
+
+It also passes parameter values to the test class.
+
+==============================================================================
+
+FLOW
+
+Suite
+   ↓
+Test
+   ↓
+Parameters
+   ↓
+Class
+   ↓
+Test Method
+
+==============================================================================
+
+INTERVIEW QUESTIONS
+
+Q1. What is testng.xml?
+
+Ans:
+testng.xml is used to control the execution of TestNG test classes.
+
+------------------------------------------------------------
+
+Q2. Why use testng.xml?
+
+Ans:
+1. Execute multiple classes.
+2. Pass parameters.
+3. Control execution order.
+4. Parallel execution.
+5. Group execution.
+
+==============================================================================
+-->
+
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<!-- Root Tag -->
+<suite name="Practice Suite">
+
+    <!-- Test Tag -->
+    <test name="Parameters Demo">
+
+        <!-- Parameter Values -->
+
+        <parameter name="username" value="Admin"/>
+
+        <parameter name="password" value="admin123"/>
+
+        <!-- Execute Class -->
+
+        <classes>
+
+            <class name="com.orangehrm.practice.ParametersDemo"/>
+
+        </classes>
+
+    </test>
+
+</suite>

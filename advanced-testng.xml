@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<!--
+==============================================================================
+FILE NAME : advanced-testng.xml
+==============================================================================
+
+PURPOSE
+
+Execute multiple test classes using a single TestNG XML file.
+
+==============================================================================
+
+WHAT IS ADVANCED TESTNG.XML?
+
+It is used to
+
+✓ Execute Multiple Classes
+
+✓ Execute Groups
+
+✓ Parallel Execution
+
+✓ Include / Exclude Classes
+
+==============================================================================
+
+INTERVIEW QUESTION
+
+Q. Why use testng.xml?
+
+Ans:
+
+To control test execution from a single XML file.
+
+==============================================================================
+-->
+
+<suite name="OrangeHRM Automation Suite">
+
+    <test name="Regression Test">
+
+        <classes>
+
+            <class name="com.orangehrm.tests.LoginTest"/>
+
+            <class name="com.orangehrm.tests.AddEmployeeTest"/>
+
+            <class name="com.orangehrm.tests.SearchEmployeeTest"/>
+
+            <class name="com.orangehrm.tests.EditEmployeeTest"/>
+
+            <class name="com.orangehrm.tests.DeleteEmployeeTest"/>
+
+        </classes>
+
+    </test>
+
+</suite>

@@ -1,0 +1,9 @@
+name: OrangeHRM Test Suite
+configFailurePolicy: skip
+listeners:
+  - com.orangehrm.listeners.TestListener
+tests:
+  - name: Edit Employee Test
+  classes:
+    - com.orangehrm.tests.EditEmployeeTest
+
